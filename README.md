@@ -35,15 +35,9 @@ I'm expanding my knowledge of backend development, software architecture and clo
 - Component-driven development and scalable web applications.
 - Software architecture, cloud services and deployment strategies.
 
-## Selected project
-
-**[Blackjack](https://github.com/camilohinestroza/blackjack-public)** — A personal project exploring game logic and web development.
-
 ## GitHub activity
 
-<p align="center">
-  <a href="https://github.com/camilohinestroza"><img src="https://github-readme-stats.vercel.app/api?username=camilohinestroza&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;hide_rank=true" alt="GitHub activity statistics" width="460"></a>
-</p>
+[View my contribution history on GitHub](https://github.com/camilohinestroza#contribution-activity)
 
 ---
 
